@@ -1,16 +1,16 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="bn">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <meta name="theme-color" content="#0B3D2E">
-<meta name="description" content="Dhaka MRT Line-6 fare chart and calculator — find the exact fare between any two stations, which direction to board, and current service hours by ticket type.">
+<meta name="description" content="ঢাকা MRT Line-6 ভাড়া তালিকা ও ক্যালকুলেটর — যেকোনো দুটি স্টেশনের মধ্যে সঠিক ভাড়া, কোন দিকে ট্রেনে উঠবেন এবং টিকিটের ধরন অনুযায়ী চলাচলের সময়সূচী জেনে নিন।">
 <meta property="og:title" content="Dhaka MRT Line-6 — Fare Chart & Calculator">
-<meta property="og:description" content="Find the exact fare between any two Dhaka Metro stations, plus service hours for MRT Pass and Single Journey Ticket holders.">
+<meta property="og:description" content="যেকোনো দুটি মেট্রো স্টেশনের মধ্যে সঠিক ভাড়া বের করুন, সাথে MRT পাস ও সিঙ্গেল জার্নি টিকিটের চলাচলের সময়সূচী।">
 <meta property="og:type" content="website">
 <title>MRT Line-6 — Fare Chart &amp; Calculator</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600;700&family=Inter:wght@400;500;600&family=Hind+Siliguri:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
   :root{
     --bg:#F5F2EA;
@@ -30,10 +30,10 @@
   body{
     background:var(--bg);
     color:var(--ink);
-    font-family:'Inter',sans-serif;
+    font-family:'Inter','Hind Siliguri',sans-serif;
     -webkit-font-smoothing:antialiased;
   }
-  h1,h2,h3,.display{font-family:'Space Grotesk',sans-serif;}
+  h1,h2,h3,.display{font-family:'Space Grotesk','Hind Siliguri',sans-serif;}
   .mono{font-family:'IBM Plex Mono',monospace;}
 
   /* ---------- Header ---------- */
@@ -164,7 +164,7 @@
     display:block;
     width:100%;
     padding:14px 34px 14px 14px;
-    font-family:'Space Grotesk',sans-serif;
+    font-family:'Space Grotesk','Hind Siliguri',sans-serif;
     font-size:16px;
     font-weight:600;
     color:var(--ink);
@@ -264,7 +264,7 @@
     margin:0 0 4px;
   }
   .direction-copy .dvalue{
-    font-family:'Space Grotesk',sans-serif;
+    font-family:'Space Grotesk','Hind Siliguri',sans-serif;
     font-size:22px;
     font-weight:700;
     line-height:1.15;
@@ -443,7 +443,7 @@
   }
 
   /* ---------- Matrix section ---------- */
-  .matrix-section{padding:72px 0 90px;}
+  .matrix-section{padding-top:72px; padding-bottom:90px;}
   .section-head{
     display:flex;
     justify-content:space-between;
@@ -473,7 +473,7 @@
     max-width:480px;
   }
   .search-box{
-    font-family:'Inter',sans-serif;
+    font-family:'Inter','Hind Siliguri',sans-serif;
     font-size:16px;
     padding:11px 12px;
     border:1px solid var(--rail);
@@ -583,9 +583,9 @@
     border-top:1px solid #E7E2D2;
     border-bottom:1px solid #E7E2D2;
   }
-  .schedule-section{padding:0;}
+  .schedule-section{padding-top:0; padding-bottom:0;}
   .pass-heading{
-    font-family:'Space Grotesk',sans-serif;
+    font-family:'Space Grotesk','Hind Siliguri',sans-serif;
     font-weight:600;
     font-size:15px;
     color:var(--green);
@@ -709,7 +709,7 @@
   }
   .single-title{
     margin:2px 0 4px;
-    font-family:'Space Grotesk',sans-serif;
+    font-family:'Space Grotesk','Hind Siliguri',sans-serif;
     font-weight:700;
     font-size:14px;
     color:var(--ink);
@@ -754,7 +754,7 @@
   }
   footer a:hover{color:var(--gold);}
   footer .credit{
-    font-family:'Inter',sans-serif;
+    font-family:'Inter','Hind Siliguri',sans-serif;
     font-size:13px;
     color:var(--ink);
   }
@@ -764,7 +764,7 @@
     .calc-section{margin-top:-72px;}
     .calc-card{padding:20px; border-radius:14px;}
     .ticket-fare{font-size:36px;}
-    .matrix-section{padding:48px 0 70px;}
+    .matrix-section{padding-top:48px; padding-bottom:70px;}
   }
 </style>
 </head>
@@ -772,28 +772,28 @@
 
 <header>
   <div class="wrap">
-    <p class="eyebrow">Dhaka Mass Transit Company Ltd — MRT Line-6</p>
-    <h1>Metro fare chart &amp; calculator</h1>
-    <p class="lead">Uttara North to Motijheel, 17 stations, one continuous fare table. Pick two stations to get the exact fare and the direction to board.</p>
+    <p class="eyebrow">ঢাকা ম্যাস ট্রানজিট কোম্পানি লিমিটেড — MRT Line-6</p>
+    <h1>মেট্রোরেল ভাড়া তালিকা ও ক্যালকুলেটর</h1>
+    <p class="lead">উত্তরা উত্তর থেকে মতিঝিল পর্যন্ত ১৭টি স্টেশনের সব ভাড়া একসাথে। দুটি স্টেশন বেছে নিলেই দেখতে পাবেন সঠিক ভাড়া আর কোন দিকের ট্রেনে উঠতে হবে।</p>
   </div>
 </header>
 
 <div class="wrap calc-section">
   <div class="calc-card">
     <div>
-      <p class="route-title">Route</p>
-      <p class="route-hint">Choose stations from the dropdowns, or tap directly on the route line.</p>
+      <p class="route-title">রুট</p>
+      <p class="route-hint">ড্রপডাউন থেকে স্টেশন বাছুন, অথবা রুট লাইনে সরাসরি ট্যাপ করুন।</p>
 
       <div class="select-row">
         <div class="select-group">
-          <label for="fromSelect">From</label>
+          <label for="fromSelect">যাত্রা শুরু</label>
           <div class="select-shell shell-from">
             <select id="fromSelect"></select>
           </div>
         </div>
-        <button class="swap-btn" id="swapBtn" title="Swap stations" aria-label="Swap From and To">⇅</button>
+        <button class="swap-btn" id="swapBtn" title="স্টেশন অদলবদল করুন" aria-label="যাত্রা শুরু ও গন্তব্য অদলবদল করুন">⇅</button>
         <div class="select-group">
-          <label for="toSelect">To</label>
+          <label for="toSelect">গন্তব্য</label>
           <div class="select-shell shell-to">
             <select id="toSelect"></select>
           </div>
@@ -809,10 +809,10 @@
 
     <div class="ticket-wrap">
       <div class="ticket" id="ticket">
-        <div class="ticket-empty" id="ticketEmpty">Select a <strong>From</strong> and <strong>To</strong> station to see your fare and boarding direction.</div>
+        <div class="ticket-empty" id="ticketEmpty">যাত্রা শুরু আর <strong>গন্তব্য</strong> বেছে নিলেই ভাড়া আর কোন দিকে উঠতে হবে তা দেখতে পাবেন।</div>
       </div>
-      <button class="reset-btn" id="resetBtn">Reset selection</button>
-      <p class="note">Kamalapur is under construction and not yet operational. Trains currently run Uttara North ↔ Motijheel; the direction shown assumes the full planned line.</p>
+      <button class="reset-btn" id="resetBtn">নির্বাচন মুছুন</button>
+      <p class="note">কমলাপুর স্টেশন এখনো নির্মাণাধীন, তাই চালু হয়নি। এখন ট্রেন চলে শুধু উত্তরা উত্তর থেকে মতিঝিল পর্যন্ত — এখানে দিক দেখানো হচ্ছে পুরো লাইন চালু হলে যেমন হবে সেভাবে।</p>
     </div>
   </div>
 </div>
@@ -825,117 +825,117 @@
 <div class="wrap schedule-section">
   <div class="section-head">
     <div>
-      <span class="section-eyebrow">Timetable</span>
-      <h2>Service hours &amp; ticket access</h2>
-      <p>Official first/last train times from DMTCL — how early and how late you can travel depends on your ticket type.</p>
+      <span class="section-eyebrow">সময়সূচী</span>
+      <h2>চলাচলের সময়সূচী ও টিকিট সুবিধা</h2>
+      <p>আপনার টিকিটের ধরনের উপর নির্ভর করবে আপনি সকাল কয়টা থেকে রাত কয়টা পর্যন্ত যাত্রা করতে পারবেন। সময়গুলো DMTCL-এর অফিসিয়াল সময়সূচী অনুযায়ী।</p>
     </div>
   </div>
 
-  <p class="pass-heading">🎫 MRT / Rapid Pass holders — full timetable</p>
+  <p class="pass-heading">🎫 MRT / র‍্যাপিড পাস ধারীদের সম্পূর্ণ সময়সূচী</p>
   <div class="schedule-grid pass-grid">
     <div class="sched-card">
       <div class="sched-icon">🗓️</div>
-      <h3>Regular days</h3>
-      <p class="sched-sub">Saturday – Thursday</p>
+      <h3>নিয়মিত কর্মদিবস</h3>
+      <p class="sched-sub">শনি – বৃহস্পতিবার</p>
 
       <div class="time-block">
-        <div class="time-block-label">First train</div>
-        <div class="time-line"><span>Uttara North</span><span class="mono">6:30 AM</span></div>
-        <div class="time-line"><span>Motijheel</span><span class="mono">7:15 AM</span></div>
+        <div class="time-block-label">প্রথম ট্রেন</div>
+        <div class="time-line"><span>উত্তরা উত্তর</span><span class="mono">6:30 AM</span></div>
+        <div class="time-line"><span>মতিঝিল</span><span class="mono">7:15 AM</span></div>
       </div>
       <div class="time-block">
-        <div class="time-block-label">Last train</div>
-        <div class="time-line"><span>Uttara North</span><span class="mono">9:50 PM</span></div>
-        <div class="time-line"><span>Motijheel</span><span class="mono">10:30 PM</span></div>
+        <div class="time-block-label">সর্বশেষ ট্রেন</div>
+        <div class="time-line"><span>উত্তরা উত্তর</span><span class="mono">9:50 PM</span></div>
+        <div class="time-line"><span>মতিঝিল</span><span class="mono">10:30 PM</span></div>
       </div>
-      <p class="sched-note">Until 3:00 PM, Motijheel trains depart from <strong>Platform 1</strong>; after 3:00 PM they depart from <strong>Platform 2</strong>.</p>
+      <p class="sched-note">বিকাল ৩:০০টা পর্যন্ত মতিঝিল স্টেশনের ট্রেন <strong>প্লাটফর্ম-০১</strong> থেকে ছাড়ে; এরপর থেকে <strong>প্লাটফর্ম-০২</strong> থেকে ছাড়ে।</p>
     </div>
 
     <div class="sched-card friday">
-      <span class="friday-banner">⚠ Maintenance day</span>
+      <span class="friday-banner">⚠ রক্ষণাবেক্ষণ দিবস</span>
       <div class="sched-icon">🛠️</div>
-      <h3>Friday</h3>
-      <p class="sched-sub">No morning service</p>
+      <h3>শুক্রবার</h3>
+      <p class="sched-sub">সকালে কোনো সার্ভিস নেই</p>
 
       <div class="time-block">
-        <div class="time-block-label">First train</div>
-        <div class="time-line"><span>Uttara North</span><span class="mono">3:00 PM</span></div>
-        <div class="time-line"><span>Motijheel</span><span class="mono">3:20 PM</span></div>
+        <div class="time-block-label">প্রথম ট্রেন</div>
+        <div class="time-line"><span>উত্তরা উত্তর</span><span class="mono">3:00 PM</span></div>
+        <div class="time-line"><span>মতিঝিল</span><span class="mono">3:20 PM</span></div>
       </div>
       <div class="time-block">
-        <div class="time-block-label">Last train</div>
-        <div class="time-line"><span>Uttara North</span><span class="mono">9:50 PM</span></div>
-        <div class="time-line"><span>Motijheel</span><span class="mono">10:30 PM</span></div>
+        <div class="time-block-label">সর্বশেষ ট্রেন</div>
+        <div class="time-line"><span>উত্তরা উত্তর</span><span class="mono">9:50 PM</span></div>
+        <div class="time-line"><span>মতিঝিল</span><span class="mono">10:30 PM</span></div>
       </div>
-      <p class="sched-note">Weekly maintenance means no early or morning trains — service begins mid-afternoon only.</p>
+      <p class="sched-note">সাপ্তাহিক রক্ষণাবেক্ষণের কারণে সকালে কোনো ট্রেন চলে না — সার্ভিস শুরু হয় বিকেলে।</p>
     </div>
 
     <div class="sched-card">
       <div class="sched-icon">🏛️</div>
-      <h3>Government holidays</h3>
-      <p class="sched-sub">Same hours as a regular day</p>
+      <h3>সরকারি ছুটির দিন</h3>
+      <p class="sched-sub">নিয়মিত দিনের মতোই সময়সূচী</p>
 
       <div class="time-block">
-        <div class="time-block-label">First train</div>
-        <div class="time-line"><span>Uttara North</span><span class="mono">6:30 AM</span></div>
-        <div class="time-line"><span>Motijheel</span><span class="mono">7:15 AM</span></div>
+        <div class="time-block-label">প্রথম ট্রেন</div>
+        <div class="time-line"><span>উত্তরা উত্তর</span><span class="mono">6:30 AM</span></div>
+        <div class="time-line"><span>মতিঝিল</span><span class="mono">7:15 AM</span></div>
       </div>
       <div class="time-block">
-        <div class="time-block-label">Last train</div>
-        <div class="time-line"><span>Uttara North</span><span class="mono">9:50 PM</span></div>
-        <div class="time-line"><span>Motijheel</span><span class="mono">10:30 PM</span></div>
+        <div class="time-block-label">সর্বশেষ ট্রেন</div>
+        <div class="time-line"><span>উত্তরা উত্তর</span><span class="mono">9:50 PM</span></div>
+        <div class="time-line"><span>মতিঝিল</span><span class="mono">10:30 PM</span></div>
       </div>
-      <p class="sched-note">Same Platform 1 → Platform 2 switch at Motijheel at 3:00 PM applies as on regular days.</p>
+      <p class="sched-note">নিয়মিত দিনের মতোই বিকাল ৩:০০টায় মতিঝিলে প্লাটফর্ম-০১ থেকে প্লাটফর্ম-০২-তে পরিবর্তন হয়।</p>
     </div>
   </div>
 
-  <p class="pass-heading single-heading">🎟️ Single Journey Ticket users — restricted window</p>
+  <p class="pass-heading single-heading">🎟️ সিঙ্গেল জার্নি টিকিট ব্যবহারকারীদের সীমিত সময়</p>
   <div class="single-card">
     <div class="single-row">
       <div class="single-icon">☀️</div>
       <div>
-        <p class="single-title">Regular days (Sat–Thu)</p>
-        <p class="single-desc">Travel only between <strong class="mono">7:00–7:15 AM</strong> and <strong class="mono">9:30–9:45 PM</strong>. Ticket counters and vending machines don't operate during the early-morning and late-night extended windows reserved for pass holders.</p>
+        <p class="single-title">নিয়মিত দিন (শনি–বৃহস্পতি)</p>
+        <p class="single-desc">টিকিট বিক্রি শুরু হয় সকাল <strong class="mono">7:00–7:15 AM</strong>-এর মধ্যে, আর যাত্রার শেষ সময় <strong class="mono">9:30–9:45 PM</strong>-এর মধ্যেই। এর বাইরে টিকিট কাউন্টার ও ভেন্ডিং মেশিন বন্ধ থাকে।<br>** স্টেশন ভেদে সময়ের কিছুটা ভিন্নতা থাকতে পারে।</p>
       </div>
     </div>
     <div class="single-row">
       <div class="single-icon">🌙</div>
       <div>
-        <p class="single-title">Friday</p>
-        <p class="single-desc">No morning service. Trains start around <strong class="mono">3:00–3:20 PM</strong> and single-ticket travel closes by <strong class="mono">10:10–10:30 PM</strong>.</p>
+        <p class="single-title">শুক্রবার</p>
+        <p class="single-desc">সকালে কোনো সার্ভিস নেই। টিকিট বিক্রি শুরু হয় দুপুর <strong class="mono">3:10–3:30 PM</strong>-এর মধ্যে, তবে যাত্রার শেষ সময় অন্যান্য দিনের মতোই <strong class="mono">9:30–9:45 PM</strong>।</p>
       </div>
     </div>
   </div>
 
-  <p class="sched-source">Schedules per DMTCL's published timetable for MRT/Rapid Pass and Single Journey Ticket holders. Always confirm on the <a href="https://dmtcl.gov.bd/pages/static-pages/6922df5f933eb65569e218ed" target="_blank" rel="noopener noreferrer">official DMTCL website</a> before travelling, as schedules can change.</p>
+  <p class="sched-source">MRT/র‍্যাপিড পাস ও সিঙ্গেল জার্নি টিকিট ধারীদের জন্য DMTCL-এর প্রকাশিত সময়সূচী অনুযায়ী। যাত্রার আগে সবসময় <a href="https://dmtcl.gov.bd/pages/static-pages/6922df5f933eb65569e218ed" target="_blank" rel="noopener noreferrer">DMTCL-এর অফিসিয়াল ওয়েবসাইট</a> দেখে নিশ্চিত হয়ে নিন, কারণ সময়সূচী পরিবর্তন হতে পারে।</p>
 </div>
 </div>
 
 <div class="wrap matrix-section">
   <div class="section-head">
     <div>
-      <span class="section-eyebrow">Fare table</span>
-      <h2>Full fare matrix</h2>
-      <p>Every station-pair fare in Taka. Selecting a route above highlights it here too.</p>
+      <span class="section-eyebrow">ভাড়ার তালিকা</span>
+      <h2>সম্পূর্ণ ভাড়ার ম্যাট্রিক্স</h2>
+      <p>দুই স্টেশনের মধ্যকার প্রতিটি ভাড়া টাকায় দেখানো হয়েছে। উপরে কোনো রুট বাছলে সেটা এখানেও হাইলাইট হয়ে যাবে।</p>
     </div>
-    <input class="search-box" id="searchBox" type="text" placeholder="Filter stations…" autocomplete="off">
+    <input class="search-box" id="searchBox" type="text" placeholder="স্টেশন খুঁজুন…" autocomplete="off">
   </div>
-  <div class="swipe-hint">↔ Swipe to see all stations</div>
+  <div class="swipe-hint">↔ সব স্টেশন দেখতে সোয়াইপ করুন</div>
   <div class="matrix-scroll">
     <table class="matrix" id="matrixTable"></table>
   </div>
 </div>
 
 <footer>
-  <div class="credit">Developed by <a href="https://www.linkedin.com/in/mdkhalidsakib" target="_blank" rel="noopener noreferrer">Md Khalid Sakib</a></div>
+  <div class="credit">Idea &amp; direction by <a href="https://www.linkedin.com/in/mdkhalidsakib" target="_blank" rel="noopener noreferrer">Md Khalid Sakib</a>, built with Claude AI</div>
   MRT LINE-6 · FARE DATA PER DMTCL PUBLISHED CHART · KAMALAPUR SEGMENT NOT YET IN SERVICE
 </footer>
 
 <script>
 const stations = [
-  "Uttara North","Uttara Center","Uttara South","Pallabi","Mirpur 11","Mirpur 10",
-  "Kazipara","Shewrapara","Agargaon","Bijoy Sarani","Farmgate","Karwan Bazar",
-  "Shahbag","Dhaka University","Bangladesh Secretariat","Motijheel","Kamalapur"
+  "উত্তরা উত্তর","উত্তরা সেন্টার","উত্তরা দক্ষিণ","পল্লবী","মিরপুর ১১","মিরপুর ১০",
+  "কাজীপাড়া","শেওড়াপাড়া","আগারগাঁও","বিজয় সরণি","ফার্মগেট","কারওয়ান বাজার",
+  "শাহবাগ","ঢাকা বিশ্ববিদ্যালয়","বাংলাদেশ সচিবালয়","মতিঝিল","কমলাপুর"
 ];
 
 const fares = [
@@ -972,7 +972,7 @@ stations.forEach((name, i) => {
   row.innerHTML = `
     <button class="station-btn" data-idx="${i}" aria-label="${name}">
       <span class="dot ${underConstruction ? "is-construction" : ""}" data-dot="${i}"></span>
-      <span class="station-name">${name}${underConstruction ? '<span class="badge-construction">Under construction</span>' : ""}</span>
+      <span class="station-name">${name}${underConstruction ? '<span class="badge-construction">নির্মাণাধীন</span>' : ""}</span>
     </button>`;
   routeEl.appendChild(row);
 });
@@ -992,11 +992,11 @@ function selectStation(idx){
   } else {
     toIdx = idx;
   }
-  render();
+  render(true);
 }
 
 document.getElementById("resetBtn").addEventListener("click", () => {
-  fromIdx = null; toIdx = null; render();
+  fromIdx = null; toIdx = null; render(false);
 });
 
 // ---------- Dropdowns ----------
@@ -1005,26 +1005,26 @@ const toSelect = document.getElementById("toSelect");
 
 function buildSelect(el, placeholder){
   el.innerHTML = `<option value="" disabled selected>${placeholder}</option>` +
-    stations.map((s,i) => `<option value="${i}">${s}${i===KAMALAPUR_IDX ? " (under construction)" : ""}</option>`).join("");
+    stations.map((s,i) => `<option value="${i}">${s}${i===KAMALAPUR_IDX ? " (নির্মাণাধীন)" : ""}</option>`).join("");
 }
-buildSelect(fromSelect, "Select origin station");
-buildSelect(toSelect, "Select destination station");
+buildSelect(fromSelect, "যাত্রার স্টেশন নির্বাচন করুন");
+buildSelect(toSelect, "গন্তব্য স্টেশন নির্বাচন করুন");
 
 fromSelect.addEventListener("change", () => {
   fromIdx = fromSelect.value === "" ? null : parseInt(fromSelect.value, 10);
-  render();
+  render(true);
 });
 toSelect.addEventListener("change", () => {
   toIdx = toSelect.value === "" ? null : parseInt(toSelect.value, 10);
-  render();
+  render(true);
 });
 
 document.getElementById("swapBtn").addEventListener("click", () => {
   const tmp = fromIdx; fromIdx = toIdx; toIdx = tmp;
-  render();
+  render(false);
 });
 
-function render(){
+function render(shouldScroll){
   // dots
   document.querySelectorAll(".dot").forEach(dot => {
     const i = parseInt(dot.dataset.dot, 10);
@@ -1058,11 +1058,18 @@ function render(){
   renderDirectionBanner();
   renderMatrixHighlight();
 
-  if (fromIdx !== null && toIdx !== null && window.innerWidth <= 720) {
+  if (shouldScroll && fromIdx !== null && toIdx !== null && window.innerWidth <= 720) {
     requestAnimationFrame(() => {
       document.getElementById("ticket").scrollIntoView({behavior:"smooth", block:"center"});
     });
   }
+}
+
+// Resize only needs to reposition the route line fill / matrix highlight —
+// it must never trigger an auto-scroll (mobile browsers fire resize while
+// the user is simply scrolling, e.g. when the URL bar collapses).
+function repositionOnly(){
+  render(false);
 }
 
 function renderDirectionBanner(){
@@ -1070,8 +1077,8 @@ function renderDirectionBanner(){
   if (fromIdx === null || toIdx === null) { wrap.innerHTML = ""; return; }
 
   const towardsMotijheel = toIdx > fromIdx;
-  const originLabel = "Uttara North";
-  const destLabel = "Motijheel";
+  const originLabel = stations[0];
+  const destLabel = stations[15];
   // position of train along the whole 0..16 line, based on the FROM station
   const pct = (fromIdx / (stations.length - 1)) * 100;
   const trainEmoji = "🚆";
@@ -1087,8 +1094,8 @@ function renderDirectionBanner(){
       </div>
       <div class="end-dot ${towardsMotijheel ? "active" : ""}"></div>
       <div class="direction-copy">
-        <p class="dlabel">Board towards</p>
-        <p class="dvalue">${towardsMotijheel ? destLabel : originLabel}&nbsp;bound</p>
+        <p class="dlabel">কোন দিকে উঠবেন</p>
+        <p class="dvalue">${towardsMotijheel ? destLabel : originLabel}&nbsp;অভিমুখী ট্রেনে উঠুন</p>
       </div>
     </div>
   `;
@@ -1097,29 +1104,29 @@ function renderDirectionBanner(){
 function renderTicket(){
   const ticket = document.getElementById("ticket");
   if (fromIdx === null || toIdx === null) {
-    ticket.innerHTML = `<div class="ticket-empty">Select a <strong>From</strong> and <strong>To</strong> station on the route to see your fare and boarding direction.</div>`;
+    ticket.innerHTML = `<div class="ticket-empty"><strong>যাত্রা শুরু</strong> ও <strong>গন্তব্য</strong> স্টেশন নির্বাচন করলে ভাড়া এবং কোন দিকে যেতে হবে তা দেখা যাবে।</div>`;
     return;
   }
   const fare = fares[fromIdx][toIdx];
   const warn = (fromIdx === KAMALAPUR_IDX || toIdx === KAMALAPUR_IDX)
-    ? `<div class="ticket-direction" style="margin-top:8px;">⚠ Kamalapur is not yet in service.</div>` : "";
+    ? `<div class="ticket-direction" style="margin-top:8px;">⚠ কমলাপুর এখনো চালু হয়নি।</div>` : "";
 
   ticket.innerHTML = `
     <div>
       <div class="ticket-row">
         <div>
-          <p class="ticket-label">From</p>
+          <p class="ticket-label">যাত্রা শুরু</p>
           <p class="ticket-station">${stations[fromIdx]}</p>
         </div>
         <div style="text-align:right;">
-          <p class="ticket-label">To</p>
+          <p class="ticket-label">গন্তব্য</p>
           <p class="ticket-station">${stations[toIdx]}</p>
         </div>
       </div>
     </div>
     <div>
-      <p class="ticket-label" style="margin-top:14px;">Fare</p>
-      <p class="ticket-fare mono">${fare}<small>Taka</small></p>
+      <p class="ticket-label" style="margin-top:14px;">ভাড়া</p>
+      <p class="ticket-fare mono">${fare}<small>টাকা</small></p>
       ${warn}
     </div>
   `;
@@ -1131,7 +1138,7 @@ function buildMatrix(filter=""){
   const f = filter.trim().toLowerCase();
   const visible = stations.map((s,i) => ({s,i})).filter(o => o.s.toLowerCase().includes(f));
 
-  let html = "<thead><tr><th class='corner'>Station</th>";
+  let html = "<thead><tr><th class='corner'>স্টেশন</th>";
   visible.forEach(o => html += `<th data-col="${o.i}">${o.s}</th>`);
   html += "</tr></thead><tbody>";
 
@@ -1172,8 +1179,8 @@ document.getElementById("searchBox").addEventListener("input", (e) => {
 });
 
 buildMatrix();
-render();
-window.addEventListener("resize", render);
+render(false);
+window.addEventListener("resize", repositionOnly);
 </script>
 
 </body>

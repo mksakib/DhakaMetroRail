@@ -1,6 +1,8 @@
-# Dhaka MRT Line-6 — Fare Chart & Calculator
+# Dhaka MRT Line-6 — Fare Chart & Calculator (বাংলা)
 
-A single-page, mobile-friendly website for the Dhaka Metro Rail (MRT Line-6) fare chart. Pick two stations and instantly see the fare, which direction to board, and current service hours by ticket type — no backend, no build step, just one HTML file.
+A single-page, mobile-friendly, **Bangla-language** website for the Dhaka Metro Rail (MRT Line-6) fare chart. Pick two stations and instantly see the fare, which direction to board, and current service hours by ticket type — no backend, no build step, just one HTML file.
+
+Station names, labels, and all page content are in Bangla; common transit terms (MRT, DMTCL) are kept as-is. The page title stays in English.
 
 **Live look:** open `index.html` in any browser, or deploy it as a static site (see below).
 
@@ -47,11 +49,11 @@ Connect this repo through either dashboard and deploy with default static-site s
 All station names and fares live in two JS arrays near the top of the `<script>` block in `index.html`:
 
 ```js
-const stations = [ "Uttara North", "Uttara Center", ... ];
+const stations = [ "উত্তরা উত্তর", "উত্তরা সেন্টার", ... ]; // Bangla station names
 const fares = [ [0,20,20,...], [20,0,20,...], ... ]; // symmetric matrix, Taka
 ```
 
-Edit these arrays directly to update fares or add/remove stations — the calculator, matrix, and route diagram all read from the same data, so nothing else needs to change.
+Edit these arrays directly to update fares, station names, or add/remove stations — the calculator, matrix, and route diagram all read from the same data, so nothing else needs to change.
 
 ---
 
